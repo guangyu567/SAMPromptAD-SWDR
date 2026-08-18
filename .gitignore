@@ -22,7 +22,6 @@ wheels/
 
 # PyTorch
 *.pth
-*.pt
 *.ckpt
 
 # Datasets
@@ -33,6 +32,7 @@ datasets/visa/
 
 # Results
 result*/
+!result_samprompt-ad/
 *.csv
 logs/
 
