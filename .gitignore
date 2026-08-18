@@ -26,7 +26,10 @@ wheels/
 *.ckpt
 
 # Datasets
-datasets/STWAD/gangguan/test/
+datasets/STWAD/gangguan/train/
+datasets/STWAD/gangguan/ground_truth/
+datasets/mvtec/
+datasets/visa/
 
 # Results
 result*/
