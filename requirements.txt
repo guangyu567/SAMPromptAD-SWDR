@@ -1,0 +1,33 @@
+# PyTorch (安装时使用: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118)
+# 或根据你的 CUDA 版本从 https://pytorch.org 选择合适的版本
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Core dependencies
+setuptools==59.5.0
+diffusers[torch]
+opencv-python
+pycocotools
+matplotlib
+onnxruntime
+onnx
+ipykernel
+transformers
+addict
+yapf
+timm
+loguru
+tqdm
+scikit-image
+scikit-learn
+pandas
+tensorboard
+seaborn
+open_clip_torch
+SciencePlots
+
+# Additional dependencies 
+numpy
+scipy
+Pillow
