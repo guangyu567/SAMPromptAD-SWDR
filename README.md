@@ -30,6 +30,8 @@ Minimal deployment package for **SAMPromptAD** anomaly detection inference. Opti
 ```bash
 git clone https://github.com/YOUR_USERNAME/SAMPromptAD-SWDR-main.git
 cd SAMPromptAD-SWDR-main
+conda create -n sampro_ad python=3.10 -y
+conda activate sampro_ad
 pip install -r requirements.txt
 ```
 
@@ -48,21 +50,25 @@ datasets/STWAD/gangguan/
 
 Download trained checkpoint and place it:
 ```
-result-centercore-sam-last/STWAD/gangguan/
-├── cls/checkpoint.pt      # Classification task
-└── seg/checkpoint.pt      # Segmentation task
+result_samprompt-ad/STWAD/k_4/checkpoint/CLS-Seed_111-gangguan-check_point.pt      # Classification task
+
+or
+
+https://huggingface.co/wjgasaskjk/SAMPromptAD-SWDR-checkpoint
+├── CLS-Seed_111-gangguan-check_point.pt      # Classification task
+└── SEG-Seed_111-gangguan-check_point.pt      # Segmentation task
 ```
 
 ### 4. Run Inference
 
 **Classification Task:**
 ```bash
-python test_cls.py --use-cpu 1
+python test_cls.py --use-cpu 1  or  python test_cls.py
 ```
 
 **Segmentation Task:**
 ```bash
-python test_seg.py --use-cpu 1
+python test_seg.py --use-cpu 1  or  python test_seg.py
 ```
 
 ## 📊 Output
@@ -76,7 +82,6 @@ After inference completes:
 ```
 
 Results include:
-- Anomaly scores for each image
 - Heatmaps (if `--vis True`)
 - Side-by-side comparisons
 
@@ -120,6 +125,7 @@ SAMPromptAD-SWDR-main/
 ├── SAMPromptAD/              # Core model (5 files + CLIPAD module)
 ├── datasets/                 # Dataset loaders (4 files + seeds)
 ├── utils/                    # Utilities (6 files)
+├── result_samprompt-ad/STWAD/k_4/checkpoint/     # Weights (2 files)
 ├── test_cls.py              # Classification inference
 ├── test_seg.py              # Segmentation inference
 ├── requirements.txt         # Python dependencies
@@ -155,7 +161,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-Based on SAMPromptAD framework for few-shot anomaly detection.
+Based on SAMPromptAD-SWDR framework for few-shot anomaly detection.
 
 ## 📧 Contact
 
